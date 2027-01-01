@@ -22,18 +22,21 @@ body {
 }
 .title1 {
     color:white;
-    background-color: rgba(0,128, 255, 0.1);
+    background-color: rgba(0, 128, 255, 0.2);
 }
-.maincontent, .contentinfo {
-    background-color: rgba(0, 0, 0, 0.500);
+.maincontent {
+    background-color: white;
 }
-.contentinfo h1 {
-    color: white;
+.contentinfo {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+.contentinfo h1, .contentinfo h3, .contentinfo p {
+    color: black;
 }
 .textcontentblock {
 	background:rgba(0,0,0,0.3);
 }
-.maincontent h3, .maincontent p, .textcontentblock p {
+.h3, .p{
 	color:white;
 }
 .title2 h1 {
@@ -45,18 +48,18 @@ body {
     color: #FF8000;
 }
 .otherlinks li a:hover:not(.active){
-    background-color:rgba(0,0,0,0.6);
-    color: #FF8000;
+    background-color:rgba(255,128,0,0.5);
+    color: white;
 }
 .otherlinks li a {
-	background-color:rgba(0,0,0,0.2);
-    color:white
+	background-color:rgba(0,0,0,0.1);
+    color:black;
 }
 .txrcontenta ul {
 	background-color:rgba(0,0,0,0.2);
 }
 .otherlinks ul {
-	background-color:rgba(0,0,0,0.2);
+	background-color:rgba(255, 255, 255, 0.01);
 }
 .otherlinks p{
     color: white;
@@ -65,10 +68,10 @@ body {
     background-color: rgba(0,0,0,0.2);
 }
 .backbutton button:hover:not(.active) {
-    background-color:rgba(0,0,0,0.6);
-    color: #FF8000;
+    background-color:rgb(255,128,0);
+    color: white;
 }
 .backbutton button {
-    background-color:rgba(0,0,0,0.2);
-    color: white;
+    background-color: rgba(0,0,0,0.2);;
+    color: black;
 }

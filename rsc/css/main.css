@@ -106,7 +106,7 @@ html, body
     width: 100%;
 }
 .backbutton {
-    width: 100%;
+    width: 50%;
 }
 .backbutton button {
   border: none;
@@ -118,5 +118,4 @@ html, body
   cursor: pointer;
   align-self: center;
   margin: auto;
-  width: 100%;
 }

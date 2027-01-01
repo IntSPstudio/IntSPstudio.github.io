@@ -15,12 +15,11 @@ ID: 530002002
 		<link rel="stylesheet" href="rsc/css/light_colors.css" media="(prefers-color-scheme: light)">
 		<link rel="stylesheet" href="rsc/css/dark_colors.css" media="(prefers-color-scheme: dark)">
 		<style>
-			.page{
-				display:none;
-			}
-			.page.active{
-				display:block;
-			}
+			.page { display: none; }
+			.page.active { display: block; }
+			.media-box { margin: 1rem 0; }
+			.media-box img { max-width: 100%; height: auto; display: block; }
+			.media-box--logo img { max-width: 480px; }
 		</style>
 	</head>
 	<body>
@@ -28,7 +27,6 @@ ID: 530002002
 			<!-- MAIN MENU -->
 			<div id="toc" class="page">
 				<div class="title1"><h1>Highlights</h1></div>
-
 				<div class="contentinfo">
 					<div class="otherlinks">
 						<ul>
@@ -38,9 +36,7 @@ ID: 530002002
 						</ul>
 					</div>
 				</div>
-
 				<div class="title1"><h1>Menu</h1></div>
-
 				<div class="contentinfo">
 					<div class="otherlinks">
 						<ul>
@@ -117,7 +113,6 @@ ID: 530002002
 			<!-- PYTHON: MAIN MENU -->
 			<div id="980000000" class="page">
 				<div class="title1"><h1>Python</h1></div>
-
 				<div class="contentinfo">
 					<div class="title2"><h1>Softwares</h1></div>
 					<div class="otherlinks">
@@ -145,8 +140,12 @@ ID: 530002002
 			<div id="980001001" class="page">
 				<div class="title1"><h1>IT8c</h1></div>
 				<div class="contentinfo">
-					<br><img src="rsc/img/prd_it8c_logo.png" width="480" alt="SoftwarePicture"><br>
-
+					<div class="media-box media-box--logo">
+						<picture>
+							<source srcset="rsc/img/prd_it8c_blogo.png" media="(prefers-color-scheme: light)">
+							<img src="rsc/img/prd_it8c_wlogo.png" width="480" alt="SoftwarePicture">
+						</picture>
+					</div>
 					<h1>Info</h1>
 					<p>This is the central data handling library for the functionality of my softwares. There is no need to write the same lines for each different software.</p>
 				</div>
@@ -189,38 +188,21 @@ ID: 530002002
 				</div>
 			</div>
 		</div>
-
 		<!-- SYSTEM  -->
-		<br>
 		<div class="maincontent">
-		<div class="backbutton">
-		<button onclick="history.back()">BACK</button>
+			<div class="backbutton">
+				<button type="button" onclick="history.back()">BACK</button>
+			</div>
+			<script>
+				function showPage() {
+					const hash = location.hash.replace("#", "") || "toc";
+					document.querySelectorAll(".page").forEach((page) => {
+						page.classList.toggle("active", page.id === hash);
+					});
+				}
+				window.addEventListener("hashchange", showPage);
+				showPage();
+			</script>
 		</div>
-		</div>
-		<script>
-			function showPage(){
-
-			let hash=location.hash.replace("#","")
-
-			if(!hash){
-			hash="toc"
-			}
-
-			document.querySelectorAll(".page").forEach(p=>{
-			p.classList.remove("active")
-			})
-
-			let page=document.getElementById(hash)
-
-			if(page){
-			page.classList.add("active")
-			}
-
-			}
-
-			window.addEventListener("hashchange",showPage)
-
-			showPage()
-		</script>
 	</body>
 </html>
