@@ -119,3 +119,9 @@ html, body
   align-self: center;
   margin: auto;
 }
+
+picture img {
+    max-width: 1000px;
+    width: 100%;
+    height: auto;
+}
